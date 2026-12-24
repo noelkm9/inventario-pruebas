@@ -1,3 +1,6 @@
+import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.13.2/firebase-app.js';
+import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js';
+import { getFirestore, collection, doc, getDocs, addDoc, query, orderBy, onSnapshot, deleteDoc, runTransaction } from 'https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js';
 const firebaseConfig = {
   apiKey: 'AIzaSyANebHataeH-Q2jPsEIY_Y070h3HZ92ig',
   authDomain: 'inventario-pruebas-v1.firebaseapp.com',
