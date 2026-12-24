@@ -2,12 +2,12 @@ import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.13.2/fireba
 import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from 'https://www.gstatic.com/firebasejs/10.13.2/firebase-auth.js';
 import { getFirestore, collection, doc, getDocs, addDoc, query, orderBy, onSnapshot, deleteDoc, runTransaction } from 'https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore.js';
 const firebaseConfig = {
-  apiKey: 'AIzaSyANebHataeH-Q2jPsEIY_Y070h3HZ92ig',
-  authDomain: 'inventario-pruebas-v1.firebaseapp.com',
-  projectId: 'inventario-pruebas-v1',
-  storageBucket: 'inventario-pruebas-v1.firebasestorage.app',
-  messagingSenderId: '228992889020',
-  appId: '1:228992889020:web:00da0ed301f124571120b9'
+  apiKey: "AIzaSyAAnebHataeH-Q2jPsEIY_YO70h3HZ92ig",
+  authDomain: "inventario-pruebas-v1.firebaseapp.com",
+  projectId: "inventario-pruebas-v1",
+  storageBucket: "inventario-pruebas-v1.firebasestorage.app",
+  messagingSenderId: "228992889020",
+  appId: "1:228992889020:web:00da0ed301f124571120b9"
 };
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
